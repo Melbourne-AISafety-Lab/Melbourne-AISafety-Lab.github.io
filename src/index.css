@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..700,50,0&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --heritage: #000f46;
+  --heritage-dark: #000b34;
+  --heritage-75: #404b74;
+  --blue-light: #46c8f0;
+  --sage: #abc1a7;
+  --grey-light: #f4f4f4;
+  --grey-border: #d9d9d9;
+  --ink: #2d2d2d;
+  --grey-dark-75: #616161;
+  --white: #ffffff;
+  --display: 'Fraunces', Georgia, serif;
+  --sans: 'Source Sans 3', Helvetica, Arial, sans-serif;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--white);
+  font-size: 18px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 32px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  color: var(--heritage);
+  background: var(--sage);
+}
+
+:focus-visible {
+  outline: 3px solid var(--blue-light);
+  outline-offset: 3px;
+}
