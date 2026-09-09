@@ -5,10 +5,8 @@ import { people } from './data'
 import { phdCandidates } from './candidates'
 import { researchFellows } from './research-fellows'
 import { publicationYears } from './publications-data'
-import SiteFooter from './SiteFooter'
 
-const baseUrl = import.meta.env.BASE_URL
-const labMemberNames = new Set(
+const initiativeMemberNames = new Set(
   [...people, ...researchFellows, ...phdCandidates].map((person) => normalizeAuthorName(person.name)),
 )
 
@@ -31,9 +29,9 @@ function normalizeAuthorName(name: string) {
     .toLowerCase()
 }
 
-function isLabMember(name: string) {
+function isInitiativeMember(name: string) {
   const normalized = normalizeAuthorName(name)
-  return labMemberNames.has(AUTHOR_ALIASES[normalized] ?? normalized)
+  return initiativeMemberNames.has(AUTHOR_ALIASES[normalized] ?? normalized)
 }
 
 function PublicationAuthors({ authors }: { authors: string }) {
@@ -42,7 +40,7 @@ function PublicationAuthors({ authors }: { authors: string }) {
       {authors.split(', ').map((author, index) => (
         <span key={`${author}-${index}`}>
           {index > 0 ? ', ' : ''}
-          {isLabMember(author) ? <strong>{author}</strong> : author}
+          {isInitiativeMember(author) ? <strong>{author}</strong> : author}
         </span>
       ))}
     </p>
@@ -60,8 +58,7 @@ function Publications() {
       <header className="site-header">
         <div className="container header-inner">
           <a className="brand" href="./">
-            <img src={`${baseUrl}uom-logo.svg`} alt="The University of Melbourne" />
-            <span>Melbourne AI Safety Lab</span>
+            <span>Melbourne AI Safety Initiative</span>
           </a>
           <nav aria-label="Primary navigation">
             <a href="./#about">About</a>
@@ -124,8 +121,6 @@ function Publications() {
           ))}
         </section>
       </main>
-
-      <SiteFooter />
     </>
   )
 }

@@ -2,7 +2,6 @@ import './App.css'
 import { capabilities, people, type Person } from './data'
 import { phdCandidates } from './candidates'
 import { researchFellows } from './research-fellows'
-import SiteFooter from './SiteFooter'
 
 const baseUrl = import.meta.env.BASE_URL
 
@@ -24,6 +23,23 @@ function PersonCard({ person }: { person: Person }) {
         </a>
       </h3>
       <p className="role">{person.role}</p>
+      {person.capabilities && (
+        <ul className="person-tags" aria-label="Research capabilities">
+          {capabilities.filter((capability) => person.capabilities?.includes(capability.id)).map((capability) => (
+            <li key={capability.id}>
+              <a
+                className="capability-tag"
+                data-capability={capability.id}
+                href={`#capability-${capability.id}`}
+                aria-label={capability.title}
+                title={capability.title}
+              >
+                {capability.shortTitle}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
     </article>
   )
 }
@@ -35,14 +51,8 @@ function App() {
 
       <header className="site-header">
         <div className="container header-inner">
-          <a
-            className="brand"
-            href="https://www.unimelb.edu.au"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <img src={`${baseUrl}uom-logo.svg`} alt="The University of Melbourne" />
-            <span>Melbourne AI Safety Lab</span>
+          <a className="brand" href="./">
+            <span>Melbourne AI Safety Initiative</span>
           </a>
           <nav aria-label="Primary navigation">
             <a href="#about">About</a>
@@ -56,7 +66,7 @@ function App() {
       <main id="main">
         <section className="hero container">
           <p className="eyebrow">University of Melbourne</p>
-          <h1>Melbourne AI Safety <em>Lab</em></h1>
+          <h1>Melbourne AI Safety <em>Initiative</em></h1>
           <p>
             We research how to make advanced artificial intelligence safer,
             secure, and reliable in real-world use.
@@ -86,7 +96,12 @@ function App() {
               </div>
               <div className="capabilities-grid">
                 {capabilities.map((capability, index) => (
-                  <article className="capability" key={capability.title}>
+                  <article
+                    className="capability"
+                    id={`capability-${capability.id}`}
+                    data-capability={capability.id}
+                    key={capability.id}
+                  >
                     <span>{String(index + 1).padStart(2, '0')}</span>
                     <div>
                       <h3>{capability.title}</h3>
@@ -100,9 +115,9 @@ function App() {
         </section>
 
         <section className="section container" id="people">
-          <h2>Faculty</h2>
+          <h2>Academics</h2>
           <p className="section-intro">
-            Faculty contributing expertise across AI safety, security, privacy,
+            Academics contributing expertise across AI safety, security, privacy,
             intelligent systems, and responsible deployment.
           </p>
           <div className="people-grid">
@@ -111,7 +126,7 @@ function App() {
 
           <div className="fellows-heading">
             <h2>Research Fellows</h2>
-            <p>Researchers working across the lab's core capability areas.</p>
+            <p>Researchers working across the initiative's core capability areas.</p>
           </div>
           <div className="people-grid">
             {researchFellows.map((person) => <PersonCard person={person} key={person.name} />)}
@@ -119,15 +134,21 @@ function App() {
 
           <div className="fellows-heading">
             <h2>PhD Candidates</h2>
-            <p>Graduate researchers supervised by participating faculty.</p>
+            <p>Graduate researchers supervised by participating academics.</p>
           </div>
           <div className="people-grid">
             {phdCandidates.map((person) => <PersonCard person={person} key={person.name} />)}
           </div>
         </section>
-      </main>
 
-      <SiteFooter />
+        <section className="section container" id="engagement">
+          <h2>Engagement</h2>
+          <p className="section-intro">
+            For engagement enquiries, contact Sarah Erfani at{' '}
+            <a href="mailto:sarah.erfani@unimelb.edu.au">sarah.erfani@unimelb.edu.au</a>.
+          </p>
+        </section>
+      </main>
     </>
   )
 }

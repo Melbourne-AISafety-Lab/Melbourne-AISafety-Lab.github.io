@@ -7,6 +7,7 @@ export const researchFellows: Person[] = [
     role: 'Postdoctoral Research Fellow, Generative AI',
     focus: 'AI safety, adversarial machine learning, robust learning, and trustworthy machine learning.',
     profile: 'https://hanxunh.github.io',
+    capabilities: ['foundation', 'trustworthy', 'security', 'multimodal'],
   },
   {
     name: 'Zesheng Ye',
@@ -14,6 +15,7 @@ export const researchFellows: Person[] = [
     role: 'Research Fellow, Trustworthy Machine Learning',
     focus: 'Trustworthy machine learning, model reprogramming, and uncertainty-aware learning.',
     profile: 'https://findanexpert.unimelb.edu.au/profile/1066601-zesheng-ye',
+    capabilities: ['trustworthy'],
   },
   {
     name: 'Neil Marchant',
@@ -21,6 +23,7 @@ export const researchFellows: Person[] = [
     role: 'Research Fellow in Machine Learning',
     focus: 'Machine learning security, adversarial robustness, and statistical evaluation.',
     profile: 'https://findanexpert.unimelb.edu.au/profile/565139-neil-marchant',
+    capabilities: ['trustworthy', 'security'],
   },
   {
     name: 'Markus Hiller',
@@ -28,6 +31,7 @@ export const researchFellows: Person[] = [
     role: 'Research Fellow in AI',
     focus: 'Generative AI, computer vision, and reliable visual modelling.',
     profile: 'https://findanexpert.unimelb.edu.au/profile/940677-markus-hiller',
+    capabilities: ['trustworthy', 'multimodal'],
   },
   {
     name: 'Basim Azam',
@@ -35,6 +39,7 @@ export const researchFellows: Person[] = [
     role: 'Research Fellow',
     focus: 'Computer vision, adversarial learning, and multimodal AI.',
     profile: 'https://findanexpert.unimelb.edu.au/profile/1065421-basim-azam',
+    capabilities: ['trustworthy', 'security', 'multimodal'],
   },
   {
     name: 'Danny Xu',
@@ -42,6 +47,7 @@ export const researchFellows: Person[] = [
     role: 'Research Fellow in Computer Vision',
     focus: 'Efficient AI, generative vision, deep learning, and reliable visual systems.',
     profile: 'https://findanexpert.unimelb.edu.au/profile/1120327-danny-xu',
+    capabilities: ['multimodal', 'systems'],
   },
   {
     name: 'Chunhua Liu',
@@ -49,6 +55,7 @@ export const researchFellows: Person[] = [
     role: 'Postdoctoral Research Fellow in NLP Technology',
     focus: 'Language-model reasoning, automated code review, and cultural alignment.',
     profile: 'https://findanexpert.unimelb.edu.au/profile/877696-chunhua-liu',
+    capabilities: ['foundation', 'multimodal'],
   },
   {
     name: 'Xueqi Ma',
@@ -56,6 +63,7 @@ export const researchFellows: Person[] = [
     role: 'Associate Research Fellow - Research Focussed',
     focus: 'Adversarial learning, robust machine learning, and trustworthy AI.',
     profile: 'https://findanexpert.unimelb.edu.au/profile/1017721-xueqi-ma',
+    capabilities: ['trustworthy', 'security'],
   },
   {
     name: 'Kushani Perera',
@@ -63,6 +71,7 @@ export const researchFellows: Person[] = [
     role: 'Elizabeth & Vernon Puzey Fellow',
     focus: 'Generative AI, social media analytics, misinformation, and data mining.',
     profile: 'https://findanexpert.unimelb.edu.au/profile/931111-kushani-perera',
+    capabilities: ['multimodal', 'systems'],
   },
   {
     name: 'Aaron Bembenek',
@@ -70,5 +79,6 @@ export const researchFellows: Person[] = [
     role: 'Research Fellow - AI Human Teams for Cybersecurity',
     focus: 'Formal methods, program analysis, verification, and security assurance.',
     profile: 'https://findanexpert.unimelb.edu.au/profile/1049189-aaron-bembenek',
+    capabilities: ['security', 'systems'],
   },
 ]
