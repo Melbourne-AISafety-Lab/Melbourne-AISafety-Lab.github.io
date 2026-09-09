@@ -46,6 +46,7 @@
 
 .site-header nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 26px;
 }
 
@@ -55,10 +56,31 @@
   text-decoration: none;
 }
 
-.site-header nav a:hover {
+.site-header nav a:hover,
+.site-header nav a.active {
   color: var(--blue-light);
   text-decoration: underline;
   text-underline-offset: 5px;
+}
+
+.news-page {
+  padding-block: 70px;
+}
+
+.news-page h1 {
+  margin: 0;
+  color: var(--heritage);
+  font-family: var(--display);
+  font-size: clamp(3.4rem, 7vw, 5.5rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.news-page p {
+  margin: 24px 0 0;
+  color: var(--heritage-75);
+  font-size: 1.2rem;
 }
 
 .hero {

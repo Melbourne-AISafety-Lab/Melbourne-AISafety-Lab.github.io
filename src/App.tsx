@@ -58,6 +58,7 @@ function App() {
             <a href="#about">About</a>
             <a href="#capabilities">Capabilities</a>
             <a href="#people">People</a>
+            <a href={`${baseUrl}news.html`}>News</a>
             <a href={`${baseUrl}publications.html`}>Publications</a>
           </nav>
         </div>
