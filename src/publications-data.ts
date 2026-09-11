@@ -53,6 +53,12 @@ export const publicationYears: PublicationYear[] = [
             "url": "https://2026.emnlp.org/program/main_papers/"
           },
           {
+            "title": "Conformal Privacy Auditing: Calibrated Re-identification Attacks with Statistical Guarantees",
+            "authors": "Shuo Huang, Gholamreza Haffari, Xingliang Yuan, Lizhen Qu",
+            "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+            "url": "https://xyuancs.github.io/"
+          },
+          {
             "title": "HarmProfile: Characterizing Harmful Distributions in Frontier LLMs",
             "authors": "Zhouyuan Ma, Yutao Wu, Hanxun Huang, Xiang Zheng, Xiao Liu, Yixin Cao, Zuxuan Wu, Xingjun Ma, Yu-Gang Jiang",
             "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026",
@@ -213,6 +219,12 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Xiang Zheng, Yutao Wu, Hanxun Huang, Yige Li, Xingjun Ma, Bo Li, Yu-Gang Jiang, Cong Wang",
             "venue": "International Conference on Machine Learning (ICML)",
             "url": "https://icml.cc/virtual/2026/poster/61428"
+          },
+          {
+            "title": "Multilingual Unlearning in LLMs: Transfer, Dynamics, and Reversibility",
+            "authors": "Chaoyi Xiang, Olga Ohrimenko, Benjamin I. P. Rubinstein, Lea Frermann",
+            "venue": "International Conference on Machine Learning (ICML)",
+            "url": "https://icml.cc/virtual/2026/poster/64258"
           }
         ]
       },
@@ -250,14 +262,14 @@ export const publicationYears: PublicationYear[] = [
       },
       {
         "shortName": "WWW",
-        "name": "The ACM Web Conference (WWW)",
+        "name": "ACM Web Conference (WWW)",
         "date": "29 June–3 July 2026",
         "location": "Dubai, UAE",
         "publications": [
           {
             "title": "From Newborn to Impact: Bias-Aware Citation Prediction",
             "authors": "Mingfei Lu, Mengjia Wu, Jiawei Xu, Weikai Li, Feng Liu, Ying Ding, Yizhou Sun, Jie Lu, Yi Zhang",
-            "venue": "The ACM Web Conference (WWW)",
+            "venue": "ACM Web Conference (WWW)",
             "url": "https://dl.acm.org/doi/10.1145/3774904.3792702"
           }
         ]
@@ -393,6 +405,12 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Yilin Geng, Haonan Li, Honglin Mu, Xudong Han, Timothy Baldwin, Omri Abend, Eduard Hovy, Lea Frermann",
             "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
             "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40339"
+          },
+          {
+            "title": "Scalable Solutions to Zero-Sum Partially Observable Stochastic Games Through Belief Aggregation with Approximation Guarantees",
+            "authors": "Kim Hammar, Tansu Alpcan",
+            "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+            "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38750"
           }
         ]
       }
@@ -490,6 +508,38 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Viktoria Schram, Markus Hiller, Daniel Beck, Trevor Cohn",
             "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
             "url": "https://doi.org/10.52202/085713-0166"
+          },
+          {
+            "title": "AdaptDel: Adaptable Deletion Rate Randomized Smoothing for Certified Robustness",
+            "authors": "Zhuoqun Huang, Neil G. Marchant, Olga Ohrimenko, Benjamin I. P. Rubinstein",
+            "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4bc4dd06a34c17dc247dc3a6e50d1dc7-Abstract-Conference.html"
+          },
+          {
+            "title": "A Novel General Framework for Sharp Lower Bounds in Succinct Stochastic Bandits",
+            "authors": "Guo Zeng, Jean Honorio",
+            "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
+            "url": "https://doi.org/10.52202/085713-0898"
+          }
+        ]
+      },
+      {
+        "shortName": "EMNLP",
+        "name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+        "date": "4–9 November 2025",
+        "location": "Suzhou, China",
+        "publications": [
+          {
+            "title": "Zero-Shot Privacy-Aware Text Rewriting via Iterative Tree Search",
+            "authors": "Shuo Huang, Xingliang Yuan, Gholamreza Haffari, Lizhen Qu",
+            "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+            "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.488"
+          },
+          {
+            "title": "NAP2: A Benchmark for Naturalness and Privacy-Preserving Text Rewriting by Learning from Human",
+            "authors": "Shuo Huang, William Maclean, Xiaoxi Kang, Qiongkai Xu, Zhuang Li, Xingliang Yuan, Gholamreza Haffari, Lizhen Qu",
+            "venue": "Findings of the Association for Computational Linguistics: EMNLP 2025",
+            "url": "https://doi.org/10.18653/v1/2025.findings-emnlp.476"
           }
         ]
       },
@@ -692,25 +742,37 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Zewei Shi, Ruoxi Sun, Jieshan Chen, Jiamou Sun, Minhui Xue, Yansong Gao, Feng Liu, Xingliang Yuan",
             "venue": "ACM Web Conference (WWW)",
             "url": "https://doi.org/10.1145/3696410.3714593"
+          },
+          {
+            "title": "Dynamic Graph Unlearning: A General and Efficient Post-Processing Method via Gradient Transformation",
+            "authors": "He Zhang, Bang Wu, Xiangwen Yang, Xingliang Yuan, Xiaoning Liu, Xun Yi",
+            "venue": "ACM Web Conference (WWW)",
+            "url": "https://doi.org/10.1145/3696410.3714911"
+          },
+          {
+            "title": "FedMobile: Enabling Knowledge Contribution-aware Multi-modal Federated Learning with Incomplete Modalities",
+            "authors": "Yi Liu, Cong Wang, Xingliang Yuan",
+            "venue": "ACM Web Conference (WWW)",
+            "url": "https://doi.org/10.1145/3696410.3714623"
           }
         ]
       },
       {
         "shortName": "CHI",
-        "name": "ACM CHI Conference on Human Factors in Computing Systems (CHI)",
+        "name": "ACM Conference on Human Factors in Computing Systems (CHI)",
         "date": "26 April–1 May 2025",
         "location": "Yokohama, Japan",
         "publications": [
           {
             "title": "Illusion Spaces in VR: The Interplay Between Size and Taper Angle Perception in Grasping",
             "authors": "Jian Zhang, Wafa Johal, Jarrod Knibbe",
-            "venue": "ACM CHI Conference on Human Factors in Computing Systems (CHI)",
+            "venue": "ACM Conference on Human Factors in Computing Systems (CHI)",
             "url": "https://doi.org/10.1145/3706598.3714162"
           },
           {
             "title": "Can you pass that tool?: Implications of Indirect Speech in Physical Human-Robot Collaboration",
             "authors": "Yan Zhang, Tharaka Sachintha Ratnayake, Cherie Sew, Jarrod Knibbe, Jorge Goncalves, Wafa Johal",
-            "venue": "ACM CHI Conference on Human Factors in Computing Systems (CHI)",
+            "venue": "ACM Conference on Human Factors in Computing Systems (CHI)",
             "url": "https://doi.org/10.1145/3706598.3713780"
           }
         ]
@@ -750,6 +812,12 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Yiliao Song, Zhenqiao Yuan, Shuhai Zhang, Zhen Fang, Jun Yu, Feng Liu",
             "venue": "International Conference on Learning Representations (ICLR)",
             "url": "https://openreview.net/forum?id=z9j7wctoGV"
+          },
+          {
+            "title": "AI2TALE: An Innovative Information Theory-based Approach for Learning to Localize Phishing Attacks",
+            "authors": "Van Nguyen, Tingmin Wu, Xingliang Yuan, Marthie Grobler, Surya Nepal, Carsten Rudolph",
+            "venue": "International Conference on Learning Representations (ICLR)",
+            "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/3a819a53408e20b75d1954bf617ccc0a-Abstract-Conference.html"
           }
         ]
       },
@@ -843,6 +911,20 @@ export const publicationYears: PublicationYear[] = [
         ]
       },
       {
+        "shortName": "KDD",
+        "name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+        "date": "25–29 August 2024",
+        "location": "Barcelona, Spain",
+        "publications": [
+          {
+            "title": "BadSampler: Harnessing the Power of Catastrophic Forgetting to Poison Byzantine-robust Federated Learning",
+            "authors": "Yi Liu, Cong Wang, Xingliang Yuan",
+            "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+            "url": "https://doi.org/10.1145/3637528.3671879"
+          }
+        ]
+      },
+      {
         "shortName": "ICML",
         "name": "International Conference on Machine Learning (ICML)",
         "date": "21–27 July 2024",
@@ -894,26 +976,26 @@ export const publicationYears: PublicationYear[] = [
       },
       {
         "shortName": "CHI",
-        "name": "ACM CHI Conference on Human Factors in Computing Systems (CHI)",
+        "name": "ACM Conference on Human Factors in Computing Systems (CHI)",
         "date": "11–16 May 2024",
         "location": "Honolulu, USA",
         "publications": [
           {
             "title": "FaceVis: Exploring a Robot's Face for Affective Visualisation Design",
             "authors": "Sarah Schömbs, Jiahe Pan, Yan Zhang, Jorge Goncalves, Wafa Johal",
-            "venue": "ACM CHI Conference on Human Factors in Computing Systems (CHI)",
+            "venue": "ACM Conference on Human Factors in Computing Systems (CHI)",
             "url": "https://doi.org/10.1145/3613905.3650910"
           },
           {
             "title": "Robot-Assisted Decision-Making: Unveiling the Role of Uncertainty Visualisation and Embodiment",
             "authors": "Sarah Schömbs, Saumya Pareek, Jorge Goncalves, Wafa Johal",
-            "venue": "ACM CHI Conference on Human Factors in Computing Systems (CHI)",
+            "venue": "ACM Conference on Human Factors in Computing Systems (CHI)",
             "url": "https://doi.org/10.1145/3613904.3642911"
           },
           {
             "title": "Out of Place Robot in the Wild: Envisioning Urban Robot Contextual Adaptability Challenges Through a Design Probe",
             "authors": "Xinyan Yu, Tram Thi Minh Tran, Yiyuan Wang, Kristina Mah, Yidan Cao, Stine S Johansen, Wafa Johal, Maria Luce Lupetti, Megan Rose, Markus Rittenbruch, Rodney G Zsolczay, Marius Hoggenmüller",
-            "venue": "ACM CHI Conference on Human Factors in Computing Systems (CHI)",
+            "venue": "ACM Conference on Human Factors in Computing Systems (CHI)",
             "url": "https://doi.org/10.1145/3613905.3651002"
           }
         ]
@@ -961,6 +1043,12 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Zhaoyuan Yang, Zhiwei Xu, Jing Zhang, Richard Hartley, Peter Tu",
             "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
             "url": "https://doi.org/10.1609/aaai.v38i15.29574"
+          },
+          {
+            "title": "Federated X-armed Bandit",
+            "authors": "Wenjie Li, Qifan Song, Jean Honorio, Guang Lin",
+            "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+            "url": "https://doi.org/10.1609/aaai.v38i12.29267"
           }
         ]
       }
@@ -1042,6 +1130,12 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Zhisong Zhang, Emma Strubell, Eduard Hovy",
             "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
             "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.865"
+          },
+          {
+            "title": "FaLA: Fast Linear Adaptation for Replacing Backbone Models on Edge Devices",
+            "authors": "Shuo Huang, Lizhen Qu, Xingliang Yuan, Chunyang Chen",
+            "venue": "Findings of the Association for Computational Linguistics: EMNLP 2023",
+            "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.323"
           }
         ]
       },
@@ -1088,6 +1182,24 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Naveed Akhtar, Mohammad A. A. K. Jalwana",
             "venue": "International Conference on Machine Learning (ICML)",
             "url": "https://proceedings.mlr.press/v202/akhtar23a.html"
+          },
+          {
+            "title": "Tight Data Access Bounds for Private Top-k Selection",
+            "authors": "Hao Wu, Olga Ohrimenko, Anthony Wirth",
+            "venue": "International Conference on Machine Learning (ICML)",
+            "url": "https://proceedings.mlr.press/v202/wu23q.html"
+          },
+          {
+            "title": "Demystifying Uneven Vulnerability of Link Stealing Attacks against Graph Neural Networks",
+            "authors": "He Zhang, Bang Wu, Shuo Wang, Xiangwen Yang, Minhui Xue, Shirui Pan, Xingliang Yuan",
+            "venue": "International Conference on Machine Learning (ICML)",
+            "url": "https://proceedings.mlr.press/v202/zhang23aq.html"
+          },
+          {
+            "title": "Exact Inference in High-order Structured Prediction",
+            "authors": "Chuyang Ke, Jean Honorio",
+            "venue": "International Conference on Machine Learning (ICML)",
+            "url": "https://proceedings.mlr.press/v202/ke23a.html"
           }
         ]
       },
@@ -1122,6 +1234,12 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Tianyu Zhu, Bryce Ferenczi, Pulak Purkait, Tom Drummond, Hamid Rezatofighi, Anton van den Hengel",
             "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
             "url": "https://doi.org/10.1109/cvpr52729.2023.01489"
+          },
+          {
+            "title": "MEDIC: Remove Model Backdoors via Importance Driven Cloning",
+            "authors": "Qiuling Xu, Guanhong Tao, Jean Honorio, Yingqi Liu, Shengwei An, Guangyu Shen, Siyuan Cheng, Xiangyu Zhang",
+            "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
+            "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Xu_MEDIC_Remove_Model_Backdoors_via_Importance_Driven_Cloning_CVPR_2023_paper.html"
           }
         ]
       },
@@ -1148,6 +1266,20 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Peiyu Yang, Naveed Akhtar, Zeyi Wen, Mubarak Shah, Ajmal Mian",
             "venue": "International Conference on Learning Representations (ICLR)",
             "url": "https://openreview.net/forum?id=WUWJIV2Yxtp"
+          }
+        ]
+      },
+      {
+        "shortName": "WWW",
+        "name": "ACM Web Conference (WWW)",
+        "date": "30 April–4 May 2023",
+        "location": "Austin, USA",
+        "publications": [
+          {
+            "title": "Training-free Lexical Backdoor Attacks on Language Models",
+            "authors": "Yujin Huang, Terry Yue Zhuo, Qiongkai Xu, Han Hu, Xingliang Yuan, Chunyang Chen",
+            "venue": "ACM Web Conference (WWW)",
+            "url": "https://doi.org/10.1145/3543507.3583348"
           }
         ]
       },
@@ -1243,6 +1375,12 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Markus Hiller, Rongkai Ma, Mehrtash Harandi, Tom Drummond",
             "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
             "url": "https://doi.org/10.52202/068431-0259"
+          },
+          {
+            "title": "Support Recovery in Sparse PCA with Incomplete Data",
+            "authors": "Hanbyul Lee, Qifan Song, Jean Honorio",
+            "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
+            "url": "https://doi.org/10.52202/068431-1981"
           }
         ]
       },
@@ -1297,6 +1435,18 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Xilie Xu, Jingfeng Zhang, Feng Liu, Masashi Sugiyama, Mohan Kankanhalli",
             "venue": "International Conference on Machine Learning (ICML)",
             "url": "https://proceedings.mlr.press/v162/xu22m.html"
+          },
+          {
+            "title": "Sparse Mixed Linear Regression with Guarantees: Taming an Intractable Problem with Invex Relaxation",
+            "authors": "Adarsh Barik, Jean Honorio",
+            "venue": "International Conference on Machine Learning (ICML)",
+            "url": "https://proceedings.mlr.press/v162/barik22a.html"
+          },
+          {
+            "title": "A Simple Unified Framework for High Dimensional Bandit Problems",
+            "authors": "Wenjie Li, Adarsh Barik, Jean Honorio",
+            "venue": "International Conference on Machine Learning (ICML)",
+            "url": "https://proceedings.mlr.press/v162/li22a.html"
           }
         ]
       },
@@ -1432,6 +1582,18 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Haoang Chi, Feng Liu, Wenjing Yang, Long Lan, Tongliang Liu, Bo Han, William Cheung, James T. Kwok",
             "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
             "url": "https://proceedings.neurips.cc/paper/2021/hash/af5d5ef24881f3c3049a7b9bfe74d58b-Abstract.html"
+          },
+          {
+            "title": "Fair Sparse Regression with Clustering: An Invex Relaxation for a Combinatorial Problem",
+            "authors": "Adarsh Barik, Jean Honorio",
+            "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
+            "url": "https://proceedings.neurips.cc/paper/2021/hash/c39b9a47811f1eaf3244a63ae8c22734-Abstract.html"
+          },
+          {
+            "title": "Inverse Reinforcement Learning in a Continuous State Space with Formal Guarantees",
+            "authors": "Gregory Dexter, Kevin Bello, Jean Honorio",
+            "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
+            "url": "https://proceedings.neurips.cc/paper/2021/hash/384babc3e7faa44cf1ca671b74499c3b-Abstract.html"
           }
         ]
       },
@@ -1524,6 +1686,18 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Zhen Fang, Jie Lu, Anjin Liu, Feng Liu, Guangquan Zhang, in that exact order",
             "venue": "International Conference on Machine Learning (ICML)",
             "url": "https://proceedings.mlr.press/v139/fang21c/fang21c.pdf"
+          },
+          {
+            "title": "A Lower Bound for the Sample Complexity of Inverse Reinforcement Learning",
+            "authors": "Abi Komanduru, Jean Honorio",
+            "venue": "International Conference on Machine Learning (ICML)",
+            "url": "https://proceedings.mlr.press/v139/komanduru21a.html"
+          },
+          {
+            "title": "Meta Learning for Support Recovery in High-dimensional Precision Matrix Estimation",
+            "authors": "Qian Zhang, Yilin Zheng, Jean Honorio",
+            "venue": "International Conference on Machine Learning (ICML)",
+            "url": "https://proceedings.mlr.press/v139/zhang21aa.html"
           }
         ]
       },
@@ -1635,6 +1809,12 @@ export const publicationYears: PublicationYear[] = [
             "authors": "Qizhe Xie, Zihang Dai, Eduard Hovy, Minh-Thang Luong, Quoc V. Le",
             "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
             "url": "https://proceedings.neurips.cc/paper/2020/hash/44feb0096faa8326192570788b38c1d1-Abstract.html"
+          },
+          {
+            "title": "Fairness constraints can help exact inference in structured prediction",
+            "authors": "Kevin Bello, Jean Honorio",
+            "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
+            "url": "https://proceedings.neurips.cc/paper/2020/hash/8248a99e81e752cb9b41da3fc43fbe7f-Abstract.html"
           }
         ]
       },
@@ -1735,7 +1915,7 @@ export const publicationYears: PublicationYear[] = [
             "url": "https://doi.org/10.1109/cvpr42600.2020.01070"
           }
         ]
-      },
+      }
     ]
   }
 ]

@@ -10,7 +10,6 @@ export default defineConfig({
       input: {
         home: 'index.html',
         publications: 'publications.html',
-        news: 'news.html',
       },
     },
   },

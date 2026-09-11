@@ -30,11 +30,25 @@ export const phdCandidates: Person[] = [
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/ali-alrasheed"
   },
   {
+    "name": "Amir Fayaz Heidari",
+    "image": "candidates/amir-fayaz-heidari.jpg",
+    "role": "PhD Candidate",
+    "focus": "Impact of DER (Distributed Energy Resources) on Electricity Markets",
+    "profile": "https://electrical.eng.unimelb.edu.au/communications-network/people/communications-and-networks-students/amir-fayaz-heidari"
+  },
+  {
     "name": "Angela Yuan",
     "image": "candidates/angela-yuan.png",
     "role": "PhD Candidate",
     "focus": "Forecasting of listener reaction trajectory in dialogues",
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/angela-yuan"
+  },
+  {
+    "name": "Anudeex Shetty",
+    "image": "candidates/placeholder.png",
+    "role": "PhD Candidate",
+    "focus": "Watermarks for Large Language Models",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/anudeex-shetty"
   },
   {
     "name": "Aryan Yazdan Parast",
@@ -63,6 +77,13 @@ export const phdCandidates: Person[] = [
     "role": "PhD Candidate",
     "focus": "Integrating enterprise architecture and cybersecurity management in government",
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/information-systems/aulia-pradipta"
+  },
+  {
+    "name": "Bacui Li",
+    "image": "candidates/bacui-li.png",
+    "role": "PhD Candidate",
+    "focus": "Robust Quantum Machine Learning",
+    "profile": "https://electrical.eng.unimelb.edu.au/communications-network/people/communications-and-networks-students/bacui-li"
   },
   {
     "name": "Canaan Yung",
@@ -100,6 +121,13 @@ export const phdCandidates: Person[] = [
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/david-adams"
   },
   {
+    "name": "Dilki Wijekoon",
+    "image": "candidates/dilki-wijekoon.jpg",
+    "role": "PhD Candidate",
+    "focus": "Autonomous Radio Access Networks Using Game Theory and AI/ML",
+    "profile": "https://electrical.eng.unimelb.edu.au/communications-network/people/communications-and-networks-students/dilki-wijekoon"
+  },
+  {
     "name": "Dimuthu Kariyawasan",
     "image": "candidates/dimuthu-lakmal.jpg",
     "role": "PhD Candidate",
@@ -119,6 +147,20 @@ export const phdCandidates: Person[] = [
     "role": "PhD Candidate",
     "focus": "Using eye-tracking technology to improve visual data exploratory tools performance",
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/farzaneh-zirak"
+  },
+  {
+    "name": "Giacomo Rosa",
+    "image": "candidates/giacomo-rosa.jpg",
+    "role": "PhD Candidate",
+    "focus": "Efficient exploration in planning",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/giacomo-rosa"
+  },
+  {
+    "name": "Haichi Long",
+    "image": "candidates/placeholder.png",
+    "role": "PhD Candidate",
+    "focus": "Learning causal models with latent variables",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/haichi-long"
   },
   {
     "name": "Haitian He",
@@ -184,6 +226,13 @@ export const phdCandidates: Person[] = [
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/hesam-asadollahzadeh"
   },
   {
+    "name": "Hevish Cowlessur",
+    "image": "candidates/hevish-cowlessur.png",
+    "role": "PhD Candidate",
+    "focus": "Quantum Machine Learning for Cybersecurity",
+    "profile": "https://electrical.eng.unimelb.edu.au/communications-network/people/communications-and-networks-students/hevish-cowlessur"
+  },
+  {
     "name": "Hossein Hosseini",
     "image": "candidates/hossein-hosseini.jpg",
     "role": "PhD Candidate",
@@ -210,6 +259,13 @@ export const phdCandidates: Person[] = [
     "role": "PhD Candidate",
     "focus": "Post-processing methods for adversarial machine learning",
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/jiahao-yang"
+  },
+  {
+    "name": "Jiaheng Dong",
+    "image": "candidates/jiaheng-dong.jpg",
+    "role": "PhD Candidate",
+    "focus": "RiTuaL: Reliable and trustworthy machine learning for time series modeling in mobile health",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/jiaheng-dong"
   },
   {
     "name": "Jian Li",
@@ -273,6 +329,13 @@ export const phdCandidates: Person[] = [
     "role": "PhD Candidate",
     "focus": "Self-driving databases: statistical sampling for efficient cost estimation",
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/lankadinee-rathuwadu"
+  },
+  {
+    "name": "Lezhou Lang",
+    "image": "candidates/lezhou-lang.jpg",
+    "role": "PhD Candidate",
+    "focus": "Algorithms for graph inference from sparse data",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/lezhou-lang"
   },
   {
     "name": "Licheng Zhang",
@@ -464,6 +527,13 @@ export const phdCandidates: Person[] = [
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/shaona-cheng"
   },
   {
+    "name": "Shreya Jha",
+    "image": "candidates/shreya-jha.jpg",
+    "role": "PhD Candidate",
+    "focus": "How knowledge workers organize with generative AI, including calibrating trust and legitimating AI recommendations",
+    "profile": "https://fbe.unimelb.edu.au/our-people/graduate-research/management-and-marketing/shreya-jha"
+  },
+  {
     "name": "Shuhe Wang",
     "image": "candidates/shuhe-wang.jpg",
     "role": "PhD Candidate",
@@ -492,6 +562,13 @@ export const phdCandidates: Person[] = [
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/suhail-najeeb"
   },
   {
+    "name": "Takuma Adams",
+    "image": "candidates/takuma-adams.jpg",
+    "role": "PhD Candidate (Part-time)",
+    "focus": "Machine Learning and Games for Strategic Decision-Making on Complex Distributed Systems",
+    "profile": "https://electrical.eng.unimelb.edu.au/communications-network/people/communications-and-networks-students/takuma-adams"
+  },
+  {
     "name": "Tejas Umesh",
     "image": "candidates/tejas-umesh.jpg",
     "role": "PhD Candidate",
@@ -518,6 +595,13 @@ export const phdCandidates: Person[] = [
     "role": "PhD Candidate",
     "focus": "Improving automated test oracle generation for secure software systems",
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/tian-zhang"
+  },
+  {
+    "name": "Tiancheng Jiang",
+    "image": "candidates/placeholder.png",
+    "role": "PhD Candidate",
+    "focus": "Doctoral research in electrical and electronic engineering.",
+    "profile": "https://electrical.eng.unimelb.edu.au/communications-network/people/communications-and-networks-students/tiancheng-jiang"
   },
   {
     "name": "Tingxuan Wang",
@@ -576,6 +660,13 @@ export const phdCandidates: Person[] = [
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/wentao-gao"
   },
   {
+    "name": "Xiangyu Hui",
+    "image": "candidates/placeholder.png",
+    "role": "PhD Candidate",
+    "focus": "Advanced privacy-preserving techniques for secure data retrieval",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/xiangyu-hui"
+  },
+  {
     "name": "Xunye Tian",
     "image": "candidates/xunye-tian.jpg",
     "role": "PhD Candidate",
@@ -632,6 +723,20 @@ export const phdCandidates: Person[] = [
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/yue-wang"
   },
   {
+    "name": "Yuhao Sun",
+    "image": "candidates/yuhao-sun.png",
+    "role": "PhD Candidate",
+    "focus": "AI safety and privacy of foundation models",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/yuhao-sun"
+  },
+  {
+    "name": "Yutong (Tracy) Bu",
+    "image": "candidates/placeholder.png",
+    "role": "PhD Candidate",
+    "focus": "Opinion dynamics and gravitational-wave data analysis",
+    "profile": "https://www.ozgrav.org/person/yutong-bu/"
+  },
+  {
     "name": "Zaher Joukhadar",
     "image": "candidates/zaher-joukhadar.jpg",
     "role": "PhD Candidate",
@@ -646,11 +751,25 @@ export const phdCandidates: Person[] = [
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/zewei-shi"
   },
   {
+    "name": "Zhaoheng Shi",
+    "image": "candidates/zhaoheng-shi.jpg",
+    "role": "PhD Candidate",
+    "focus": "Modelling and mitigating cybersecurity risks to sensor data integrity in operational and digital twin systems",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/human-computer-interaction/zhaoheng-shi"
+  },
+  {
     "name": "Zhenkai Zhang",
     "image": "candidates/zhenkai-zhang.jpg",
     "role": "PhD Candidate",
     "focus": "To solve the current problems of NeRF and to explore the application of NeRF in robotic vision or automatic drive",
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/zhenkai-zhang"
+  },
+  {
+    "name": "Zhexiang Zhang",
+    "image": "candidates/zhexiang-zhang.jpg",
+    "role": "PhD Candidate",
+    "focus": "Cost-efficient and efficient LLM inference systems",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/zhexiang-zhang"
   },
   {
     "name": "Zhijian Zhou",
@@ -660,10 +779,31 @@ export const phdCandidates: Person[] = [
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/artificial-intelligence/zhijian-zhou"
   },
   {
+    "name": "Zhonghong Lai",
+    "image": "candidates/zhonghong-lai.jpg",
+    "role": "PhD Candidate",
+    "focus": "IP protection for on-device machine learning",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/zhonghong-lai"
+  },
+  {
     "name": "Zhuowen Chen",
     "image": "candidates/zhuowen-chen.jpg",
     "role": "PhD Candidate",
     "focus": "AI machine learning augmented data structures",
     "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/zhuowen-chen"
+  },
+  {
+    "name": "Zijun Zhang",
+    "image": "candidates/zijun-zhang.jpg",
+    "role": "PhD Candidate",
+    "focus": "Privacy-Aware LLM-powered streaming analytics",
+    "profile": "https://cis.unimelb.edu.au/people/graduate-researchers/computer-science/zijun-zhang"
+  },
+  {
+    "name": "Zixin Ye",
+    "image": "candidates/placeholder.png",
+    "role": "PhD Candidate",
+    "focus": "Local anomaly detection, game theory, and learning in multi-agent systems.",
+    "profile": "https://www.tansu.alpcan.org/team/"
   }
 ]

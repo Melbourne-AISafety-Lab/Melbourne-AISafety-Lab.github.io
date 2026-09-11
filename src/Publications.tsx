@@ -65,7 +65,6 @@ function Publications() {
             <a href="./#about">About</a>
             <a href="./#capabilities">Capabilities</a>
             <a href="./#people">People</a>
-            <a href="./news.html">News</a>
             <a className="active" href="./publications.html" aria-current="page">Publications</a>
           </nav>
         </div>

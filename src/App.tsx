@@ -58,7 +58,6 @@ function App() {
             <a href="#about">About</a>
             <a href="#capabilities">Capabilities</a>
             <a href="#people">People</a>
-            <a href={`${baseUrl}news.html`}>News</a>
             <a href={`${baseUrl}publications.html`}>Publications</a>
           </nav>
         </div>
@@ -111,6 +110,71 @@ function App() {
                   </article>
                 ))}
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="section partners-section" id="partners">
+          <div className="container">
+            <h2>Collaborators, funders and industry partners</h2>
+            <div className="partner-logos">
+              <a href="https://www.melbconnect.com.au/" target="_blank" rel="noreferrer">
+                <img
+                  className="partner-logo-melbourne-connect"
+                  src={`${baseUrl}partners/melbourne-connect.png`}
+                  alt="Melbourne Connect + The University of Melbourne"
+                  width="1265"
+                  height="626"
+                  loading="lazy"
+                />
+              </a>
+              <a href="https://www.admscentre.org.au/" target="_blank" rel="noreferrer">
+                <img
+                  className="partner-logo-adms"
+                  src={`${baseUrl}partners/adms.svg`}
+                  alt="ADM+S — ARC Centre of Excellence for Automated Decision-Making and Society"
+                  width="188"
+                  height="91"
+                  loading="lazy"
+                />
+              </a>
+              <a href="https://internetobservatory.org.au/" target="_blank" rel="noreferrer">
+                <img
+                  src={`${baseUrl}partners/aio.svg`}
+                  alt="Australian Internet Observatory (AIO)"
+                  width="194"
+                  height="75"
+                  loading="lazy"
+                />
+              </a>
+              <a href="https://www.dst.defence.gov.au/" target="_blank" rel="noreferrer">
+                <img
+                  src={`${baseUrl}partners/dstg.svg`}
+                  alt="Defence Science and Technology Group (DSTG)"
+                  width="520"
+                  height="125"
+                  loading="lazy"
+                />
+              </a>
+              <a href="https://www.arc.gov.au/" target="_blank" rel="noreferrer">
+                <img
+                  src={`${baseUrl}partners/arc.svg`}
+                  alt="Australian Research Council (ARC)"
+                  width="251"
+                  height="56"
+                  loading="lazy"
+                />
+              </a>
+              <a href="https://www.monash.edu/" target="_blank" rel="noreferrer">
+                <img
+                  className="partner-logo-monash"
+                  src={`${baseUrl}partners/monash.svg`}
+                  alt="Monash University"
+                  width="147"
+                  height="43"
+                  loading="lazy"
+                />
+              </a>
             </div>
           </div>
         </section>
